@@ -1,0 +1,24 @@
+
+# Datasets
+Data/Raw/*
+Data/Processed/*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.venv/
+credentials.json
+
+# Power BI temporary files
+*.pbit.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Power BI datasets
+Data/PowerBI/
